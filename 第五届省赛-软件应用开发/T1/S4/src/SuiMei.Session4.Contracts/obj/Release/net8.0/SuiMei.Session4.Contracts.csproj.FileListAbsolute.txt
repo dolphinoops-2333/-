@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\bin\Release\net8.0\SuiMei.Session4.Contracts.deps.json
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\bin\Release\net8.0\SuiMei.Session4.Contracts.dll
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\bin\Release\net8.0\SuiMei.Session4.Contracts.pdb
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.dll
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\refint\SuiMei.Session4.Contracts.dll
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\SuiMei.Session4.Contracts.pdb
+C:\Users\Administrator\Desktop\省赛\T1\S4\src\SuiMei.Session4.Contracts\obj\Release\net8.0\ref\SuiMei.Session4.Contracts.dll

@@ -1,0 +1,33 @@
+启动方式
+  Windows：双击 start-api.bat，或在当前目录运行 Session2Api.exe。
+  无需安装 .NET 运行时，无需数据库，所有演示数据都在程序内存中。
+  服务地址：http://localhost:5080
+  健康检查：http://localhost:5080/api/v1/health
+  业务日期：由接口根据已加载的经营数据计算，并随登录、健康检查与排程看板接口返回
+
+Android 模拟器访问
+  Android 模拟器里的 localhost 指向模拟器自身，请使用：
+  http://10.0.2.2:5080
+
+账号（密码均为 Passw0rd!）
+  E1001  Olivia Bennett   门店经理   Golden Crust Riverside（S02）
+  E1002  Ethan Carter     烘焙师     Golden Crust Riverside（S02，白班）
+  E1003  Sophia Turner    烘焙师     Golden Crust Riverside（S02，午班）
+  E1004  Mia Collins      鲜度检查员 Golden Crust Riverside（S02）
+  E2001  Noah Foster      门店经理   Golden Crust Maple Avenue（S04）
+  E2002  Ava Morgan       烘焙师     Golden Crust Maple Avenue（S04）
+  E2003  Lily Reed        鲜度检查员 Golden Crust Maple Avenue（S04）
+  E9001  Grace Whitfield  区域督导   全部演示门店
+
+演示终端
+  S02-OV1、S02-OV2、S02-PREP、S04-OV1、S04-OV2
+
+说明
+  1. 所有数据保存在内存中，重启程序后恢复到初始演示数据。
+  2. 接口文档见上一级目录的“S2_API_Document.pdf”。
+  3. 异常上报示例照片见 wwwroot/samples，对应接口 POST /api/v1/uploads。
+  4. 烤炉排程看板数据来自 GET /api/v1/stores/S02/oven-schedule，
+     调整任务调用 POST /api/v1/oven-schedule/tasks/{taskNo}/move，
+     需携带烘焙师或门店经理令牌，并提交 expectedVersion。
+  5. 如果 5080 端口被占用，请先关闭占用该端口的程序。
+  6. 首次启动如弹出 Windows 防火墙提示，请允许专用网络访问。

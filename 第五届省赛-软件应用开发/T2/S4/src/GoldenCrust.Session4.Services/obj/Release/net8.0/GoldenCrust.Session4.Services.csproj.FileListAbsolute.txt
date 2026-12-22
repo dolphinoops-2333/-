@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\bin\Release\net8.0\GoldenCrust.Session4.Services.deps.json
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\bin\Release\net8.0\GoldenCrust.Session4.Services.dll
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\bin\Release\net8.0\GoldenCrust.Session4.Services.pdb
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\bin\Release\net8.0\GoldenCrust.Session4.Contracts.dll
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\bin\Release\net8.0\GoldenCrust.Session4.Contracts.pdb
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCr.2344B455.Up2Date
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.dll
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\refint\GoldenCrust.Session4.Services.dll
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\GoldenCrust.Session4.Services.pdb
+C:\Users\Administrator\Desktop\省赛\T2\S4\src\GoldenCrust.Session4.Services\obj\Release\net8.0\ref\GoldenCrust.Session4.Services.dll

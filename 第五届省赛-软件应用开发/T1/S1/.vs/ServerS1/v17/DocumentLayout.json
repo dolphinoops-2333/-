@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|c:\\users\\administrator\\desktop\\\u7701\u8D5B\\t1\\s1\\servers1\\infrastructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|solutionrelative:servers1\\infrastructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|c:\\users\\administrator\\desktop\\\u7701\u8D5B\\t1\\s1\\servers1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|solutionrelative:servers1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|c:\\users\\administrator\\desktop\\\u7701\u8D5B\\t1\\s1\\servers1\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|solutionrelative:servers1\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|c:\\users\\administrator\\desktop\\\u7701\u8D5B\\t1\\s1\\servers1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DBEF4AA-A028-4EE8-80EA-3929DB2E1E8C}|ServerS1\\ServerS1.csproj|solutionrelative:servers1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Program.cs",
+              "RelativeDocumentMoniker": "ServerS1\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Program.cs",
+              "RelativeToolTip": "ServerS1\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:48:36.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Models.cs",
+              "RelativeDocumentMoniker": "ServerS1\\Models.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Models.cs",
+              "RelativeToolTip": "ServerS1\\Models.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:48:36.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Infrastructure.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Infrastructure.cs",
+              "RelativeDocumentMoniker": "ServerS1\\Infrastructure.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\Infrastructure.cs",
+              "RelativeToolTip": "ServerS1\\Infrastructure.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:48:24.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\appsettings.json",
+              "RelativeDocumentMoniker": "ServerS1\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\\u7701\u8D5B\\T1\\S1\\ServerS1\\appsettings.json",
+              "RelativeToolTip": "ServerS1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-08T11:48:22.551Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

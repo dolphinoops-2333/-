@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <RootNamespace>GoldenCrust.Session4.Services</RootNamespace>
+    <AssemblyName>GoldenCrust.Session4.Services</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GoldenCrust.Session4.Contracts\GoldenCrust.Session4.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

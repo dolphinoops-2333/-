@@ -1,0 +1,22 @@
+启动方式
+  Windows：双击 start-api.bat，或在当前目录运行 Session2Api.exe。
+  无需安装 .NET 运行时，无需数据库，所有测试数据都在程序内存中。
+  服务地址：http://localhost:5080
+  健康检查：http://localhost:5080/api/v1/health
+
+Android 模拟器访问
+  Android 模拟器里的 localhost 指向模拟器自身，请使用：
+  http://10.0.2.2:5080
+
+账号（密码均为 Passw0rd!）
+  zhangwei  操作工   Filling Line 1
+  lina      操作工   Filling Line 1（夜班）
+  chenjing  质检员   All lines
+  liuyang   班组长   All lines
+
+说明
+  1. 所有数据保存在内存中，重启程序后恢复到初始测试数据。
+  2. 接口文档见上一级目录的“S2_API_Document.pdf”。
+  3. 扫码测试图片见上一级目录的 Resource/ScanCodes，按 purpose 分为 Station、WorkOrder、Batch 三个文件夹。
+  4. 如果 5080 端口被占用，请先关闭占用该端口的程序。
+  5. 首次启动如弹出 Windows 防火墙提示，请允许专用网络访问。

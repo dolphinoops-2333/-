@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GoldenCrust.Session4.Services/1.0.0": {
+        "dependencies": {
+          "GoldenCrust.Session4.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "GoldenCrust.Session4.Services.dll": {}
+        }
+      },
+      "GoldenCrust.Session4.Contracts/1.0.0": {
+        "runtime": {
+          "GoldenCrust.Session4.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GoldenCrust.Session4.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GoldenCrust.Session4.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

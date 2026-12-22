@@ -1,0 +1,174 @@
+[
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_myriad_pro_bold.otf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/myriad_pro_bold.otf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_plus.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_plus.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_scan.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_scan.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_shield.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_shield.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_tasks.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_tasks.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_golden_crust_logo.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/golden_crust_logo.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_chevron_right.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_chevron_right.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_helvetica.ttf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/helvetica.ttf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_wifi.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_wifi.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_x.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_x.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_doc.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_doc.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_chevron_down_small.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_chevron_down_small.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_myriad_pro.otf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/myriad_pro.otf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_user.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_user.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_minus.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_minus.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_eye.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_eye.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_search.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_search.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_cellular.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_cellular.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_clock.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_clock.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_play.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_play.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_verdana.ttf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/verdana.ttf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_no_picture.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/no_picture.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_camera.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_camera.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_chevron_down.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_chevron_down.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_verdana_bold.ttf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/verdana_bold.ttf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/font_helvetica_bold.ttf.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/font/helvetica_bold.ttf"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_box.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_box.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_alert.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_alert.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_battery.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_battery.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_check.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_check.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_eyeoff.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_eyeoff.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_refresh.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_refresh.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_chevron_left.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_chevron_left.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_arrow_right.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_arrow_right.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/drawable_icon_lock.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/drawable/icon_lock.png"
+    },
+    {
+        "merged": "com.goldencrust.bakery.app-debug-46:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.goldencrust.bakery.app-main-48:/mipmap-xxxhdpi/ic_launcher_round.png"
+    }
+]
